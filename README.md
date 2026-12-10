@@ -53,10 +53,11 @@
 
 
 ## Output:
+Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/blob/main/README.md
 
+### Name:SAGADEVAN S
+### Register Number: 26018944
 
-### Name:
-### Register Number: 
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
